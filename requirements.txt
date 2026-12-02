@@ -2,4 +2,4 @@ streamlit
 pandas
 altair
 joblib
-scikit-learn==X.Y.Z
+scikit-learn==1.8.0
