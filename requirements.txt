@@ -1,0 +1,5 @@
+streamlit
+pandas
+altair
+joblib
+scikit-learn==X.Y.Z
